@@ -2,6 +2,11 @@ name: Collect BTC CEX liquidation inputs
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/collect-cex-liquidation-inputs.yml"
+      - "scripts/collect_cex_liquidation_inputs.py"
   schedule:
     - cron: "7 */4 * * *"
 

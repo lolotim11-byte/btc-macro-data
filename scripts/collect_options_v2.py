@@ -34,6 +34,7 @@ def snapshot():
     rows.extend(("linear",x) for x in linear if str(x.get("instrument_name","")).startswith("BTC_USDC-"))
 
     dex=gex=total=used=0.0
+    dex_calls=dex_puts=dex_gross=0.0
     count=0
     strikes={}
     by_scope={"inverse":{"contracts":0,"oi":0.0},"linear":{"contracts":0,"oi":0.0}}
@@ -67,7 +68,13 @@ def snapshot():
                 delta-=1
             gamma=exp(-0.5*d1*d1)/(sqrt(2*pi)*fwd*vol*sqrt(t))
 
-            dex+=delta*oi*spot
+            delta_usd=delta*oi*spot
+            dex+=delta_usd
+            dex_gross+=abs(delta_usd)
+            if parts[-1]=="C":
+                dex_calls+=delta_usd
+            else:
+                dex_puts+=delta_usd
             contribution=(1 if parts[-1]=="C" else -1)*gamma*oi*spot*spot*.01
             gex+=contribution
             strikes[k]=strikes.get(k,0.0)+contribution
@@ -86,6 +93,10 @@ def snapshot():
         "day":now.date().isoformat(),
         "spot":spot,
         "dex":dex,
+        "dex_net":dex,
+        "dex_gross":dex_gross,
+        "dex_calls":dex_calls,
+        "dex_puts":dex_puts,
         "gex":gex,
         "coverage":used/total,
         "contracts":count,

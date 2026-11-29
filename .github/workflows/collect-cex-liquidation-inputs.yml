@@ -31,12 +31,12 @@ jobs:
         run: python scripts/collect_cex_liquidation_inputs.py
       - name: Commit changed snapshots
         run: |
-          if git diff --quiet -- data/btc_cex_liquidation_inputs.json data/btc_okx_oi_history.json; then
+          git add data/btc_cex_liquidation_inputs.json data/btc_okx_oi_history.json
+          if git diff --cached --quiet; then
             echo "No data changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/btc_cex_liquidation_inputs.json data/btc_okx_oi_history.json
           git commit -m "Update BTC CEX liquidation inputs"
           git push

@@ -1,0 +1,37 @@
+name: Collect BTC CEX liquidation inputs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */4 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc-cex-liquidation-inputs
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect public CEX data
+        run: python scripts/collect_cex_liquidation_inputs.py
+      - name: Commit changed snapshots
+        run: |
+          if git diff --quiet -- data/btc_cex_liquidation_inputs.json data/btc_okx_oi_history.json; then
+            echo "No data changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/btc_cex_liquidation_inputs.json data/btc_okx_oi_history.json
+          git commit -m "Update BTC CEX liquidation inputs"
+          git push

@@ -35,6 +35,7 @@ def snapshot():
 
     dex=gex=total=used=0.0
     dex_calls=dex_puts=dex_gross=0.0
+    gex_calls=gex_puts=gex_gross=0.0
     count=0
     strikes={}
     by_scope={"inverse":{"contracts":0,"oi":0.0},"linear":{"contracts":0,"oi":0.0}}
@@ -77,6 +78,11 @@ def snapshot():
                 dex_puts+=delta_usd
             contribution=(1 if parts[-1]=="C" else -1)*gamma*oi*spot*spot*.01
             gex+=contribution
+            gex_gross+=abs(contribution)
+            if parts[-1]=="C":
+                gex_calls+=contribution
+            else:
+                gex_puts+=contribution
             strikes[k]=strikes.get(k,0.0)+contribution
             used+=oi
             count+=1
@@ -98,6 +104,10 @@ def snapshot():
         "dex_calls":dex_calls,
         "dex_puts":dex_puts,
         "gex":gex,
+        "gex_net":gex,
+        "gex_gross":gex_gross,
+        "gex_calls":gex_calls,
+        "gex_puts":gex_puts,
         "coverage":used/total,
         "contracts":count,
         "scope":"BTC inverse + BTC_USDC linear",

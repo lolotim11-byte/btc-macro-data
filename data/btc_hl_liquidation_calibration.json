@@ -196431,5 +196431,3821 @@
       "sell": 2322373.3,
       "t": 1798052400000
     }
+  },
+  {
+    "captured_at": "2026-12-24T00:30:05.374100+00:00",
+    "errors": {},
+    "hyperliquid": {
+      "funding": 1.25e-05,
+      "mark": 47114.0,
+      "oi_btc": 48875.47858,
+      "oi_usd": 2302719297.81812
+    },
+    "liqflow": {
+      "endpoint": "https://node.liqflow.app/api/coin/BTC/liq-levels",
+      "payload": {
+        "levels": [
+          {
+            "liq_price": 2357.28,
+            "long_notional": 5227.98
+          },
+          {
+            "liq_price": 2593.008,
+            "long_notional": 988907.72
+          },
+          {
+            "liq_price": 2828.736,
+            "long_notional": 1142408.61
+          },
+          {
+            "liq_price": 3064.464,
+            "long_notional": 93747.61
+          },
+          {
+            "liq_price": 3300.192,
+            "long_notional": 2198184.34
+          },
+          {
+            "liq_price": 3535.92,
+            "long_notional": 72161.06
+          },
+          {
+            "liq_price": 3771.648,
+            "long_notional": 116036.64
+          },
+          {
+            "liq_price": 4007.376,
+            "long_notional": 209342.96
+          },
+          {
+            "liq_price": 4243.104,
+            "long_notional": 610133.37
+          },
+          {
+            "liq_price": 4478.832,
+            "long_notional": 76894.95
+          },
+          {
+            "liq_price": 4714.56,
+            "long_notional": 60477.43
+          },
+          {
+            "liq_price": 4950.288,
+            "long_notional": 777439.43
+          },
+          {
+            "liq_price": 5186.016,
+            "long_notional": 1490720.77
+          },
+          {
+            "liq_price": 5421.744,
+            "long_notional": 4667306.91
+          },
+          {
+            "liq_price": 5657.472,
+            "long_notional": 375729.22
+          },
+          {
+            "liq_price": 5893.2,
+            "long_notional": 447529.61
+          },
+          {
+            "liq_price": 6128.928,
+            "long_notional": 371240.48
+          },
+          {
+            "liq_price": 6364.656,
+            "long_notional": 628335.81
+          },
+          {
+            "liq_price": 6600.384,
+            "long_notional": 5141954.67
+          },
+          {
+            "liq_price": 6836.112,
+            "long_notional": 544685.85
+          },
+          {
+            "liq_price": 7071.84,
+            "long_notional": 1022128.39
+          },
+          {
+            "liq_price": 7307.568,
+            "long_notional": 497474.24
+          },
+          {
+            "liq_price": 7543.296,
+            "long_notional": 1211510.38
+          },
+          {
+            "liq_price": 7779.024,
+            "long_notional": 47297.41
+          },
+          {
+            "liq_price": 8014.752,
+            "long_notional": 383660.05
+          },
+          {
+            "liq_price": 8250.48,
+            "long_notional": 125307.35
+          },
+          {
+            "liq_price": 8486.208,
+            "long_notional": 562372.05
+          },
+          {
+            "liq_price": 8721.936,
+            "long_notional": 199091.63
+          },
+          {
+            "liq_price": 8957.664,
+            "long_notional": 769575.54
+          },
+          {
+            "liq_price": 9193.392,
+            "long_notional": 169276.28
+          },
+          {
+            "liq_price": 9429.12,
+            "long_notional": 534109.2
+          },
+          {
+            "liq_price": 9664.848,
+            "long_notional": 240954.56
+          },
+          {
+            "liq_price": 9900.576,
+            "long_notional": 241968.66
+          },
+          {
+            "liq_price": 10136.304,
+            "long_notional": 676371.99
+          },
+          {
+            "liq_price": 10372.032,
+            "long_notional": 1868433.87
+          },
+          {
+            "liq_price": 10607.76,
+            "long_notional": 702127.16
+          },
+          {
+            "liq_price": 10843.488,
+            "long_notional": 1588963.24
+          },
+          {
+            "liq_price": 11079.216,
+            "long_notional": 1138050.0
+          },
+          {
+            "liq_price": 11314.944,
+            "long_notional": 715636.73
+          },
+          {
+            "liq_price": 11550.672,
+            "long_notional": 419124.38
+          },
+          {
+            "liq_price": 11786.4,
+            "long_notional": 235530.93
+          },
+          {
+            "liq_price": 12022.128,
+            "long_notional": 303816.62
+          },
+          {
+            "liq_price": 12257.856,
+            "long_notional": 195196.93
+          },
+          {
+            "liq_price": 12493.584,
+            "long_notional": 129049.29
+          },
+          {
+            "liq_price": 12729.312,
+            "long_notional": 1602790.1
+          },
+          {
+            "liq_price": 12965.04,
+            "long_notional": 1805542.59
+          },
+          {
+            "liq_price": 13200.768,
+            "long_notional": 966776.16
+          },
+          {
+            "liq_price": 13436.496,
+            "long_notional": 1098167.65
+          },
+          {
+            "liq_price": 13672.224,
+            "long_notional": 393379.11
+          },
+          {
+            "liq_price": 13907.952,
+            "long_notional": 170616.63
+          },
+          {
+            "liq_price": 14143.68,
+            "long_notional": 15955874.83
+          },
+          {
+            "liq_price": 14379.408,
+            "long_notional": 351095.17
+          },
+          {
+            "liq_price": 14615.136,
+            "long_notional": 1658226.73
+          },
+          {
+            "liq_price": 14850.864,
+            "long_notional": 247417.75
+          },
+          {
+            "liq_price": 15086.592,
+            "long_notional": 569787.58
+          },
+          {
+            "liq_price": 15322.32,
+            "long_notional": 11042664.49
+          },
+          {
+            "liq_price": 15558.048,
+            "long_notional": 3307103.54
+          },
+          {
+            "liq_price": 15793.776,
+            "long_notional": 4476312.07
+          },
+          {
+            "liq_price": 16029.504,
+            "long_notional": 494872.28
+          },
+          {
+            "liq_price": 16265.232,
+            "long_notional": 636895.57
+          },
+          {
+            "liq_price": 16500.96,
+            "long_notional": 706655.97
+          },
+          {
+            "liq_price": 16736.688,
+            "long_notional": 358167.01
+          },
+          {
+            "liq_price": 16972.416,
+            "long_notional": 1074352.05
+          },
+          {
+            "liq_price": 17208.144,
+            "long_notional": 587751.47
+          },
+          {
+            "liq_price": 17443.872,
+            "long_notional": 217956.47
+          },
+          {
+            "liq_price": 17679.6,
+            "long_notional": 3141688.49
+          },
+          {
+            "liq_price": 17915.328,
+            "long_notional": 2941370.61
+          },
+          {
+            "liq_price": 18151.056,
+            "long_notional": 281116.95
+          },
+          {
+            "liq_price": 18386.784,
+            "long_notional": 515360.81
+          },
+          {
+            "liq_price": 18622.512,
+            "long_notional": 3648449.0
+          },
+          {
+            "liq_price": 18858.24,
+            "long_notional": 138953.64
+          },
+          {
+            "liq_price": 19093.968,
+            "long_notional": 785676.71
+          },
+          {
+            "liq_price": 19329.696,
+            "long_notional": 249700.54
+          },
+          {
+            "liq_price": 19565.424,
+            "long_notional": 1015210.25
+          },
+          {
+            "liq_price": 19801.152,
+            "long_notional": 1899087.0
+          },
+          {
+            "liq_price": 20036.88,
+            "long_notional": 1512504.4
+          },
+          {
+            "liq_price": 20272.608,
+            "long_notional": 18802319.19
+          },
+          {
+            "liq_price": 20508.336,
+            "long_notional": 2886876.43
+          },
+          {
+            "liq_price": 20744.064,
+            "long_notional": 2365973.18
+          },
+          {
+            "liq_price": 20979.792,
+            "long_notional": 484292.33
+          },
+          {
+            "liq_price": 21215.52,
+            "long_notional": 1874159.24
+          },
+          {
+            "liq_price": 21451.248,
+            "long_notional": 4141610.84
+          },
+          {
+            "liq_price": 21686.976,
+            "long_notional": 2803658.31
+          },
+          {
+            "liq_price": 21922.704,
+            "long_notional": 738894.13
+          },
+          {
+            "liq_price": 22158.432,
+            "long_notional": 2864025.42
+          },
+          {
+            "liq_price": 22394.16,
+            "long_notional": 2278346.95
+          },
+          {
+            "liq_price": 22629.888,
+            "long_notional": 4037940.49
+          },
+          {
+            "liq_price": 22865.616,
+            "long_notional": 3524441.93
+          },
+          {
+            "liq_price": 23101.344,
+            "long_notional": 9459942.38
+          },
+          {
+            "liq_price": 23337.072,
+            "long_notional": 2682248.02
+          },
+          {
+            "liq_price": 23572.8,
+            "long_notional": 2404837.65
+          },
+          {
+            "liq_price": 23808.528,
+            "long_notional": 3424613.01
+          },
+          {
+            "liq_price": 24044.256,
+            "long_notional": 2399600.72
+          },
+          {
+            "liq_price": 24279.984,
+            "long_notional": 2860894.49
+          },
+          {
+            "liq_price": 24515.712,
+            "long_notional": 6763794.42
+          },
+          {
+            "liq_price": 24751.44,
+            "long_notional": 1509872.26
+          },
+          {
+            "liq_price": 24987.168,
+            "long_notional": 3423662.08
+          },
+          {
+            "liq_price": 25222.896,
+            "long_notional": 1445842.87
+          },
+          {
+            "liq_price": 25458.624,
+            "long_notional": 861064.41
+          },
+          {
+            "liq_price": 25694.352,
+            "long_notional": 957151.86
+          },
+          {
+            "liq_price": 25930.08,
+            "long_notional": 2900718.37
+          },
+          {
+            "liq_price": 26165.808,
+            "long_notional": 1361358.9
+          },
+          {
+            "liq_price": 26401.536,
+            "long_notional": 1977388.3
+          },
+          {
+            "liq_price": 26637.264,
+            "long_notional": 2021032.87
+          },
+          {
+            "liq_price": 26872.992,
+            "long_notional": 1387761.85
+          },
+          {
+            "liq_price": 27108.72,
+            "long_notional": 2031075.35
+          },
+          {
+            "liq_price": 27344.448,
+            "long_notional": 5066024.79
+          },
+          {
+            "liq_price": 27580.176,
+            "long_notional": 5832104.49
+          },
+          {
+            "liq_price": 27815.904,
+            "long_notional": 2134640.56
+          },
+          {
+            "liq_price": 28051.632,
+            "long_notional": 1391150.21
+          },
+          {
+            "liq_price": 28287.36,
+            "long_notional": 8245957.79
+          },
+          {
+            "liq_price": 28523.088,
+            "long_notional": 700564.76
+          },
+          {
+            "liq_price": 28758.816,
+            "long_notional": 3350647.22
+          },
+          {
+            "liq_price": 28994.544,
+            "long_notional": 7215435.13
+          },
+          {
+            "liq_price": 29230.272,
+            "long_notional": 1689130.2
+          },
+          {
+            "liq_price": 29466.0,
+            "long_notional": 16171804.98
+          },
+          {
+            "liq_price": 29701.728,
+            "long_notional": 6837408.5
+          },
+          {
+            "liq_price": 29937.456,
+            "long_notional": 46515369.41
+          },
+          {
+            "liq_price": 30173.184,
+            "long_notional": 11176818.71
+          },
+          {
+            "liq_price": 30408.912,
+            "long_notional": 3208315.6
+          },
+          {
+            "liq_price": 30644.64,
+            "long_notional": 2992588.18
+          },
+          {
+            "liq_price": 30880.368,
+            "long_notional": 6289375.79
+          },
+          {
+            "liq_price": 31116.096,
+            "long_notional": 4147609.17
+          },
+          {
+            "liq_price": 31351.824,
+            "long_notional": 2494084.74
+          },
+          {
+            "liq_price": 31587.552,
+            "long_notional": 4144161.89
+          },
+          {
+            "liq_price": 31823.28,
+            "long_notional": 4400772.09
+          },
+          {
+            "liq_price": 32059.008,
+            "long_notional": 3946851.89
+          },
+          {
+            "liq_price": 32294.736,
+            "long_notional": 2988731.67
+          },
+          {
+            "liq_price": 32530.464,
+            "long_notional": 7781059.75
+          },
+          {
+            "liq_price": 32766.192,
+            "long_notional": 1703647.74
+          },
+          {
+            "liq_price": 33001.92,
+            "long_notional": 10634918.22
+          },
+          {
+            "liq_price": 33237.648,
+            "long_notional": 3406197.0
+          },
+          {
+            "liq_price": 33473.376,
+            "long_notional": 23966774.09
+          },
+          {
+            "liq_price": 33709.104,
+            "long_notional": 9467256.55
+          },
+          {
+            "liq_price": 33944.832,
+            "long_notional": 88464867.08
+          },
+          {
+            "liq_price": 34180.56,
+            "long_notional": 44482287.07
+          },
+          {
+            "liq_price": 34416.288,
+            "long_notional": 11243132.29
+          },
+          {
+            "liq_price": 34652.016,
+            "long_notional": 9950705.45
+          },
+          {
+            "liq_price": 34887.744,
+            "long_notional": 2907988.23
+          },
+          {
+            "liq_price": 35123.472,
+            "long_notional": 11437248.17
+          },
+          {
+            "liq_price": 35359.2,
+            "long_notional": 27880647.64
+          },
+          {
+            "liq_price": 35594.928,
+            "long_notional": 3384236.1
+          },
+          {
+            "liq_price": 35830.656,
+            "long_notional": 4487423.81
+          },
+          {
+            "liq_price": 36066.384,
+            "long_notional": 31586959.38
+          },
+          {
+            "liq_price": 36302.112,
+            "long_notional": 2203450.98
+          },
+          {
+            "liq_price": 36537.84,
+            "long_notional": 16283632.93
+          },
+          {
+            "liq_price": 36773.568,
+            "long_notional": 2721437.8
+          },
+          {
+            "liq_price": 37009.296,
+            "long_notional": 3415545.5
+          },
+          {
+            "liq_price": 37245.024,
+            "long_notional": 2285120.36
+          },
+          {
+            "liq_price": 37480.752,
+            "long_notional": 7156992.03
+          },
+          {
+            "liq_price": 37716.48,
+            "long_notional": 52558828.56
+          },
+          {
+            "liq_price": 37952.208,
+            "long_notional": 4243826.74
+          },
+          {
+            "liq_price": 38187.936,
+            "long_notional": 3480199.09
+          },
+          {
+            "liq_price": 38423.664,
+            "long_notional": 12788096.91
+          },
+          {
+            "liq_price": 38659.392,
+            "long_notional": 7013699.1
+          },
+          {
+            "liq_price": 38895.12,
+            "long_notional": 34871668.29
+          },
+          {
+            "liq_price": 39130.848,
+            "long_notional": 11186924.37
+          },
+          {
+            "liq_price": 39366.576,
+            "long_notional": 3528069.31
+          },
+          {
+            "liq_price": 39602.304,
+            "long_notional": 5894940.62
+          },
+          {
+            "liq_price": 39838.032,
+            "long_notional": 1289336.93
+          },
+          {
+            "liq_price": 40073.76,
+            "long_notional": 5274155.64
+          },
+          {
+            "liq_price": 40309.488,
+            "long_notional": 2626381.43
+          },
+          {
+            "liq_price": 40545.216,
+            "long_notional": 4129490.65
+          },
+          {
+            "liq_price": 40780.944,
+            "long_notional": 2744318.5
+          },
+          {
+            "liq_price": 41016.672,
+            "long_notional": 16325763.65
+          },
+          {
+            "liq_price": 41252.4,
+            "long_notional": 13653077.7
+          },
+          {
+            "liq_price": 41488.128,
+            "long_notional": 2283182.67
+          },
+          {
+            "liq_price": 41723.856,
+            "long_notional": 2559786.85
+          },
+          {
+            "liq_price": 41959.584,
+            "long_notional": 3374200.69
+          },
+          {
+            "liq_price": 42195.312,
+            "long_notional": 2919085.36
+          },
+          {
+            "liq_price": 42431.04,
+            "long_notional": 9113254.85
+          },
+          {
+            "liq_price": 42666.768,
+            "long_notional": 3790758.94
+          },
+          {
+            "liq_price": 42902.496,
+            "long_notional": 12136664.46
+          },
+          {
+            "liq_price": 43138.224,
+            "long_notional": 15680187.63
+          },
+          {
+            "liq_price": 43373.952,
+            "long_notional": 3346315.95
+          },
+          {
+            "liq_price": 43609.68,
+            "long_notional": 4169813.34
+          },
+          {
+            "liq_price": 43845.408,
+            "long_notional": 3293683.08
+          },
+          {
+            "liq_price": 44081.136,
+            "long_notional": 4256379.73
+          },
+          {
+            "liq_price": 44316.864,
+            "long_notional": 2811592.92
+          },
+          {
+            "liq_price": 44552.592,
+            "long_notional": 9984692.24
+          },
+          {
+            "liq_price": 44788.32,
+            "long_notional": 4668615.2
+          },
+          {
+            "liq_price": 45024.048,
+            "long_notional": 3594667.19
+          },
+          {
+            "liq_price": 45259.776,
+            "long_notional": 6321064.24
+          },
+          {
+            "liq_price": 45495.504,
+            "long_notional": 68463995.0
+          },
+          {
+            "liq_price": 45731.232,
+            "long_notional": 5315212.39
+          },
+          {
+            "liq_price": 45966.96,
+            "long_notional": 5350473.53
+          },
+          {
+            "liq_price": 46202.688,
+            "long_notional": 5965331.83
+          },
+          {
+            "liq_price": 46438.416,
+            "long_notional": 7049100.73
+          },
+          {
+            "liq_price": 46674.144,
+            "long_notional": 8363310.74
+          },
+          {
+            "liq_price": 46909.872,
+            "long_notional": 16395.83
+          },
+          {
+            "liq_price": 47381.328,
+            "short_notional": 3592399.49
+          },
+          {
+            "liq_price": 47617.056,
+            "short_notional": 8072399.75
+          },
+          {
+            "liq_price": 47852.784,
+            "short_notional": 6683554.5
+          },
+          {
+            "liq_price": 48088.512,
+            "short_notional": 3777202.22
+          },
+          {
+            "liq_price": 48324.24,
+            "short_notional": 1718797.04
+          },
+          {
+            "liq_price": 48559.968,
+            "short_notional": 2598798.89
+          },
+          {
+            "liq_price": 48795.696,
+            "short_notional": 3066981.58
+          },
+          {
+            "liq_price": 49031.424,
+            "short_notional": 3409697.09
+          },
+          {
+            "liq_price": 49267.152,
+            "short_notional": 3610352.53
+          },
+          {
+            "liq_price": 49502.88,
+            "short_notional": 5435893.34
+          },
+          {
+            "liq_price": 49738.608,
+            "short_notional": 8747684.57
+          },
+          {
+            "liq_price": 49974.336,
+            "short_notional": 1959951.97
+          },
+          {
+            "liq_price": 50210.064,
+            "short_notional": 5967976.22
+          },
+          {
+            "liq_price": 50445.792,
+            "short_notional": 3635066.73
+          },
+          {
+            "liq_price": 50681.52,
+            "short_notional": 2140196.2
+          },
+          {
+            "liq_price": 50917.248,
+            "short_notional": 3259361.08
+          },
+          {
+            "liq_price": 51152.976,
+            "short_notional": 1561650.85
+          },
+          {
+            "liq_price": 51388.704,
+            "short_notional": 2538760.86
+          },
+          {
+            "liq_price": 51624.432,
+            "short_notional": 981838.71
+          },
+          {
+            "liq_price": 51860.16,
+            "short_notional": 4695013.43
+          },
+          {
+            "liq_price": 52095.888,
+            "short_notional": 642917.95
+          },
+          {
+            "liq_price": 52331.616,
+            "short_notional": 13574287.03
+          },
+          {
+            "liq_price": 52567.344,
+            "short_notional": 1161967.9
+          },
+          {
+            "liq_price": 52803.072,
+            "short_notional": 3891980.54
+          },
+          {
+            "liq_price": 53038.8,
+            "short_notional": 551274.44
+          },
+          {
+            "liq_price": 53274.528,
+            "short_notional": 2073068.88
+          },
+          {
+            "liq_price": 53510.256,
+            "short_notional": 318442.6
+          },
+          {
+            "liq_price": 53745.984,
+            "short_notional": 2840711.45
+          },
+          {
+            "liq_price": 53981.712,
+            "short_notional": 733096.16
+          },
+          {
+            "liq_price": 54217.44,
+            "short_notional": 16581830.73
+          },
+          {
+            "liq_price": 54453.168,
+            "short_notional": 485166.41
+          },
+          {
+            "liq_price": 54688.896,
+            "short_notional": 1518573.92
+          },
+          {
+            "liq_price": 54924.624,
+            "short_notional": 1061791.04
+          },
+          {
+            "liq_price": 55160.352,
+            "short_notional": 18642876.54
+          },
+          {
+            "liq_price": 55396.08,
+            "short_notional": 2770311.29
+          },
+          {
+            "liq_price": 55631.808,
+            "short_notional": 2165692.54
+          },
+          {
+            "liq_price": 55867.536,
+            "short_notional": 6327275.2
+          },
+          {
+            "liq_price": 56103.264,
+            "short_notional": 97659216.6
+          },
+          {
+            "liq_price": 56338.992,
+            "short_notional": 71718691.5
+          },
+          {
+            "liq_price": 56574.72,
+            "short_notional": 6290875.02
+          },
+          {
+            "liq_price": 56810.448,
+            "short_notional": 1414391.57
+          },
+          {
+            "liq_price": 57046.176,
+            "short_notional": 9988795.79
+          },
+          {
+            "liq_price": 57281.904,
+            "short_notional": 39996424.72
+          },
+          {
+            "liq_price": 57517.632,
+            "short_notional": 2264282.0
+          },
+          {
+            "liq_price": 57753.36,
+            "short_notional": 2690087.86
+          },
+          {
+            "liq_price": 57989.088,
+            "short_notional": 610948.52
+          },
+          {
+            "liq_price": 58224.816,
+            "short_notional": 2152790.67
+          },
+          {
+            "liq_price": 58460.544,
+            "short_notional": 16629195.09
+          },
+          {
+            "liq_price": 58696.272,
+            "short_notional": 2480416.76
+          },
+          {
+            "liq_price": 58932.0,
+            "short_notional": 904674.09
+          },
+          {
+            "liq_price": 59167.728,
+            "short_notional": 1244764.06
+          },
+          {
+            "liq_price": 59403.456,
+            "short_notional": 18168013.8
+          },
+          {
+            "liq_price": 59639.184,
+            "short_notional": 3361956.04
+          },
+          {
+            "liq_price": 59874.912,
+            "short_notional": 635389.27
+          },
+          {
+            "liq_price": 60110.64,
+            "short_notional": 32715621.74
+          },
+          {
+            "liq_price": 60346.368,
+            "short_notional": 970924.03
+          },
+          {
+            "liq_price": 60582.096,
+            "short_notional": 52401832.77
+          },
+          {
+            "liq_price": 60817.824,
+            "short_notional": 433504.73
+          },
+          {
+            "liq_price": 61053.552,
+            "short_notional": 6948092.23
+          },
+          {
+            "liq_price": 61289.28,
+            "short_notional": 1719371.27
+          },
+          {
+            "liq_price": 61525.008,
+            "short_notional": 237207.43
+          },
+          {
+            "liq_price": 61760.736,
+            "short_notional": 4612435.56
+          },
+          {
+            "liq_price": 61996.464,
+            "short_notional": 17995079.03
+          },
+          {
+            "liq_price": 62232.192,
+            "short_notional": 8391373.68
+          },
+          {
+            "liq_price": 62467.92,
+            "short_notional": 1410768.9
+          },
+          {
+            "liq_price": 62703.648,
+            "short_notional": 16447267.76
+          },
+          {
+            "liq_price": 62939.376,
+            "short_notional": 59570.35
+          },
+          {
+            "liq_price": 63175.104,
+            "short_notional": 11234341.05
+          },
+          {
+            "liq_price": 63410.832,
+            "short_notional": 4376090.42
+          },
+          {
+            "liq_price": 63646.56,
+            "short_notional": 9213821.6
+          },
+          {
+            "liq_price": 63882.288,
+            "short_notional": 146153.72
+          },
+          {
+            "liq_price": 64118.016,
+            "short_notional": 47564323.17
+          },
+          {
+            "liq_price": 64353.744,
+            "short_notional": 3029078.4
+          },
+          {
+            "liq_price": 64589.472,
+            "short_notional": 415849.65
+          },
+          {
+            "liq_price": 64825.2,
+            "short_notional": 22894698.23
+          },
+          {
+            "liq_price": 65060.928,
+            "short_notional": 384115.95
+          },
+          {
+            "liq_price": 65296.656,
+            "short_notional": 992450.24
+          },
+          {
+            "liq_price": 65532.384,
+            "short_notional": 2324842.88
+          },
+          {
+            "liq_price": 65768.112,
+            "short_notional": 118798.9
+          },
+          {
+            "liq_price": 66003.84,
+            "short_notional": 10588952.68
+          },
+          {
+            "liq_price": 66239.568,
+            "short_notional": 870136.17
+          },
+          {
+            "liq_price": 66475.296,
+            "short_notional": 4047145.2
+          },
+          {
+            "liq_price": 66711.024,
+            "short_notional": 1325829.51
+          },
+          {
+            "liq_price": 66946.752,
+            "short_notional": 1779607.79
+          },
+          {
+            "liq_price": 67182.48,
+            "short_notional": 430367.67
+          },
+          {
+            "liq_price": 67418.208,
+            "short_notional": 2226026.18
+          },
+          {
+            "liq_price": 67653.936,
+            "short_notional": 1009355.71
+          },
+          {
+            "liq_price": 67889.664,
+            "short_notional": 3070728.24
+          },
+          {
+            "liq_price": 68125.392,
+            "short_notional": 52873.79
+          },
+          {
+            "liq_price": 68361.12,
+            "short_notional": 5746027.47
+          },
+          {
+            "liq_price": 68596.848,
+            "short_notional": 7722001.4
+          },
+          {
+            "liq_price": 68832.576,
+            "short_notional": 169835.42
+          },
+          {
+            "liq_price": 69068.304,
+            "short_notional": 17475447.77
+          },
+          {
+            "liq_price": 69304.032,
+            "short_notional": 3040337.24
+          },
+          {
+            "liq_price": 69539.76,
+            "short_notional": 1639902.18
+          },
+          {
+            "liq_price": 69775.488,
+            "short_notional": 222053.89
+          },
+          {
+            "liq_price": 70011.216,
+            "short_notional": 259288.54
+          },
+          {
+            "liq_price": 70246.944,
+            "short_notional": 237160.28
+          },
+          {
+            "liq_price": 70482.672,
+            "short_notional": 1308616.65
+          },
+          {
+            "liq_price": 70718.4,
+            "short_notional": 130644.23
+          },
+          {
+            "liq_price": 70954.128,
+            "short_notional": 24897.59
+          },
+          {
+            "liq_price": 71189.856,
+            "short_notional": 834229.61
+          },
+          {
+            "liq_price": 71425.584,
+            "short_notional": 720912.33
+          },
+          {
+            "liq_price": 71661.312,
+            "short_notional": 902278.15
+          },
+          {
+            "liq_price": 71897.04,
+            "short_notional": 4784926.22
+          },
+          {
+            "liq_price": 72132.768,
+            "short_notional": 14770367.6
+          },
+          {
+            "liq_price": 72368.496,
+            "short_notional": 128614.14
+          },
+          {
+            "liq_price": 72604.224,
+            "short_notional": 1389875.86
+          },
+          {
+            "liq_price": 72839.952,
+            "short_notional": 2475168.52
+          },
+          {
+            "liq_price": 73075.68,
+            "short_notional": 1114441.84
+          },
+          {
+            "liq_price": 73311.408,
+            "short_notional": 1260062.34
+          },
+          {
+            "liq_price": 73547.136,
+            "short_notional": 2124004.99
+          },
+          {
+            "liq_price": 73782.864,
+            "short_notional": 29990.73
+          },
+          {
+            "liq_price": 74018.592,
+            "short_notional": 101305.99
+          },
+          {
+            "liq_price": 74254.32,
+            "short_notional": 8720946.89
+          },
+          {
+            "liq_price": 74490.048,
+            "short_notional": 595951.5
+          },
+          {
+            "liq_price": 74725.776,
+            "short_notional": 5117149.95
+          },
+          {
+            "liq_price": 74961.504,
+            "short_notional": 1909164.37
+          },
+          {
+            "liq_price": 75197.232,
+            "short_notional": 108339.65
+          },
+          {
+            "liq_price": 75432.96,
+            "short_notional": 170857.54
+          },
+          {
+            "liq_price": 75668.688,
+            "short_notional": 13153081.64
+          },
+          {
+            "liq_price": 75904.416,
+            "short_notional": 8037.38
+          },
+          {
+            "liq_price": 76140.144,
+            "short_notional": 504931.73
+          },
+          {
+            "liq_price": 76375.872,
+            "short_notional": 3491604.08
+          },
+          {
+            "liq_price": 76611.6,
+            "short_notional": 5095692.1
+          },
+          {
+            "liq_price": 76847.328,
+            "short_notional": 10695982.15
+          },
+          {
+            "liq_price": 77083.056,
+            "short_notional": 994662.31
+          },
+          {
+            "liq_price": 77318.784,
+            "short_notional": 2026934.55
+          },
+          {
+            "liq_price": 77554.512,
+            "short_notional": 280138.21
+          },
+          {
+            "liq_price": 77790.24,
+            "short_notional": 131156.23
+          },
+          {
+            "liq_price": 78025.968,
+            "short_notional": 2289292.74
+          },
+          {
+            "liq_price": 78261.696,
+            "short_notional": 178924.62
+          },
+          {
+            "liq_price": 78497.424,
+            "short_notional": 4943.22
+          },
+          {
+            "liq_price": 78733.152,
+            "short_notional": 198636.2
+          },
+          {
+            "liq_price": 78968.88,
+            "short_notional": 245562.57
+          },
+          {
+            "liq_price": 79204.608,
+            "short_notional": 296709.42
+          },
+          {
+            "liq_price": 79440.336,
+            "short_notional": 61019.14
+          },
+          {
+            "liq_price": 79676.064,
+            "short_notional": 3421194.95
+          },
+          {
+            "liq_price": 79911.792,
+            "short_notional": 1702445.53
+          },
+          {
+            "liq_price": 80147.52,
+            "short_notional": 157429.06
+          },
+          {
+            "liq_price": 80383.248,
+            "short_notional": 5133.68
+          },
+          {
+            "liq_price": 80618.976,
+            "short_notional": 126950.84
+          },
+          {
+            "liq_price": 80854.704,
+            "short_notional": 17827.64
+          },
+          {
+            "liq_price": 81090.432,
+            "short_notional": 147920.26
+          },
+          {
+            "liq_price": 81326.16,
+            "short_notional": 7055860.47
+          },
+          {
+            "liq_price": 81561.888,
+            "short_notional": 26735.8
+          },
+          {
+            "liq_price": 81797.616,
+            "short_notional": 16169.05
+          },
+          {
+            "liq_price": 82033.344,
+            "short_notional": 47979131.85
+          },
+          {
+            "liq_price": 82269.072,
+            "short_notional": 4865501.35
+          },
+          {
+            "liq_price": 82504.8,
+            "short_notional": 6763626.11
+          },
+          {
+            "liq_price": 82740.528,
+            "short_notional": 230099.29
+          },
+          {
+            "liq_price": 82976.256,
+            "short_notional": 409827.27
+          },
+          {
+            "liq_price": 83211.984,
+            "short_notional": 279226.89
+          },
+          {
+            "liq_price": 83447.712,
+            "short_notional": 2963207.51
+          },
+          {
+            "liq_price": 83683.44,
+            "short_notional": 18511.25
+          },
+          {
+            "liq_price": 83919.168,
+            "short_notional": 123557.77
+          },
+          {
+            "liq_price": 84154.896,
+            "short_notional": 129058.25
+          },
+          {
+            "liq_price": 84390.624,
+            "short_notional": 41964.77
+          },
+          {
+            "liq_price": 84626.352,
+            "short_notional": 90963.19
+          },
+          {
+            "liq_price": 84862.08,
+            "short_notional": 762758.76
+          },
+          {
+            "liq_price": 85097.808,
+            "short_notional": 2382090.84
+          },
+          {
+            "liq_price": 85333.536,
+            "short_notional": 11660.05
+          },
+          {
+            "liq_price": 85569.264,
+            "short_notional": 55094.82
+          },
+          {
+            "liq_price": 85804.992,
+            "short_notional": 898303.78
+          },
+          {
+            "liq_price": 86040.72,
+            "short_notional": 1054282.64
+          },
+          {
+            "liq_price": 86276.448,
+            "short_notional": 2924621.66
+          },
+          {
+            "liq_price": 86512.176,
+            "short_notional": 349662.41
+          },
+          {
+            "liq_price": 86747.904,
+            "short_notional": 164962.45
+          },
+          {
+            "liq_price": 86983.632,
+            "short_notional": 721823.65
+          },
+          {
+            "liq_price": 87219.36,
+            "short_notional": 10895007.77
+          },
+          {
+            "liq_price": 87455.088,
+            "short_notional": 247241.43
+          },
+          {
+            "liq_price": 87690.816,
+            "short_notional": 235581.38
+          },
+          {
+            "liq_price": 87926.544,
+            "short_notional": 1292727.64
+          },
+          {
+            "liq_price": 88162.272,
+            "short_notional": 1396458.33
+          },
+          {
+            "liq_price": 88398.0,
+            "short_notional": 408737.27
+          },
+          {
+            "liq_price": 88633.728,
+            "short_notional": 181359.22
+          },
+          {
+            "liq_price": 88869.456,
+            "short_notional": 50847.0
+          },
+          {
+            "liq_price": 89105.184,
+            "short_notional": 2935273.74
+          },
+          {
+            "liq_price": 89340.912,
+            "short_notional": 4026947.55
+          },
+          {
+            "liq_price": 89576.64,
+            "short_notional": 42157.12
+          },
+          {
+            "liq_price": 89812.368,
+            "short_notional": 18042.15
+          },
+          {
+            "liq_price": 90048.096,
+            "short_notional": 233773.34
+          },
+          {
+            "liq_price": 90283.824,
+            "short_notional": 22957424.04
+          },
+          {
+            "liq_price": 90519.552,
+            "short_notional": 538972.27
+          },
+          {
+            "liq_price": 90755.28,
+            "short_notional": 564241.37
+          },
+          {
+            "liq_price": 90991.008,
+            "short_notional": 3109480.5
+          },
+          {
+            "liq_price": 91226.736,
+            "short_notional": 1602924.0
+          },
+          {
+            "liq_price": 91462.464,
+            "short_notional": 50386.86
+          },
+          {
+            "liq_price": 91698.192,
+            "short_notional": 872534.93
+          },
+          {
+            "liq_price": 91933.92,
+            "short_notional": 290349.48
+          },
+          {
+            "liq_price": 92169.648,
+            "short_notional": 22404.53
+          },
+          {
+            "liq_price": 92405.376,
+            "short_notional": 315489.4
+          },
+          {
+            "liq_price": 92641.104,
+            "short_notional": 4564833.59
+          },
+          {
+            "liq_price": 92876.832,
+            "short_notional": 16865.4
+          },
+          {
+            "liq_price": 93112.56,
+            "short_notional": 4317.12
+          },
+          {
+            "liq_price": 93348.288,
+            "short_notional": 164634.79
+          },
+          {
+            "liq_price": 93584.016,
+            "short_notional": 210008.19
+          },
+          {
+            "liq_price": 93819.744,
+            "short_notional": 105341.66
+          },
+          {
+            "liq_price": 94055.472,
+            "short_notional": 2511609.71
+          },
+          {
+            "liq_price": 94291.2,
+            "short_notional": 4467293.59
+          },
+          {
+            "liq_price": 94526.928,
+            "short_notional": 58513.82
+          },
+          {
+            "liq_price": 94762.656,
+            "short_notional": 2353750.68
+          },
+          {
+            "liq_price": 94998.384,
+            "short_notional": 18989.78
+          },
+          {
+            "liq_price": 95234.112,
+            "short_notional": 563497.88
+          },
+          {
+            "liq_price": 95469.84,
+            "short_notional": 1523162.13
+          },
+          {
+            "liq_price": 95705.568,
+            "short_notional": 1144936.08
+          },
+          {
+            "liq_price": 95941.296,
+            "short_notional": 43136.81
+          },
+          {
+            "liq_price": 96177.024,
+            "short_notional": 1088435.85
+          },
+          {
+            "liq_price": 96412.752,
+            "short_notional": 8774834.31
+          },
+          {
+            "liq_price": 96648.48,
+            "short_notional": 115941.4
+          },
+          {
+            "liq_price": 96884.208,
+            "short_notional": 2913.6
+          },
+          {
+            "liq_price": 97119.936,
+            "short_notional": 39653.22
+          },
+          {
+            "liq_price": 97355.664,
+            "short_notional": 103139.01
+          },
+          {
+            "liq_price": 97591.392,
+            "short_notional": 236578.98
+          },
+          {
+            "liq_price": 97827.12,
+            "short_notional": 2471620.34
+          },
+          {
+            "liq_price": 98062.848,
+            "short_notional": 20068.0
+          },
+          {
+            "liq_price": 98298.576,
+            "short_notional": 19886.01
+          },
+          {
+            "liq_price": 98534.304,
+            "short_notional": 9268.82
+          },
+          {
+            "liq_price": 98770.032,
+            "short_notional": 479725.81
+          },
+          {
+            "liq_price": 99005.76,
+            "short_notional": 62569.28
+          },
+          {
+            "liq_price": 99241.488,
+            "short_notional": 881956.98
+          },
+          {
+            "liq_price": 99477.216,
+            "short_notional": 2147351.49
+          },
+          {
+            "liq_price": 99712.944,
+            "short_notional": 39388.26
+          },
+          {
+            "liq_price": 99948.672,
+            "short_notional": 1162.61
+          },
+          {
+            "liq_price": 100184.4,
+            "short_notional": 92155.5
+          },
+          {
+            "liq_price": 100420.128,
+            "short_notional": 218451.02
+          },
+          {
+            "liq_price": 100655.856,
+            "short_notional": 663809.58
+          },
+          {
+            "liq_price": 100891.584,
+            "short_notional": 977.33
+          },
+          {
+            "liq_price": 101127.312,
+            "short_notional": 262645.31
+          },
+          {
+            "liq_price": 101363.04,
+            "short_notional": 57397.88
+          },
+          {
+            "liq_price": 101598.768,
+            "short_notional": 14293.13
+          },
+          {
+            "liq_price": 101834.496,
+            "short_notional": 17748.43
+          },
+          {
+            "liq_price": 102070.224,
+            "short_notional": 76818.1
+          },
+          {
+            "liq_price": 102305.952,
+            "short_notional": 8080.76
+          },
+          {
+            "liq_price": 102541.68,
+            "short_notional": 274335.06
+          },
+          {
+            "liq_price": 102777.408,
+            "short_notional": 136005.63
+          },
+          {
+            "liq_price": 103013.136,
+            "short_notional": 400581.08
+          },
+          {
+            "liq_price": 103248.864,
+            "short_notional": 500540.12
+          },
+          {
+            "liq_price": 103484.592,
+            "short_notional": 127346.39
+          },
+          {
+            "liq_price": 103720.32,
+            "short_notional": 34599.21
+          },
+          {
+            "liq_price": 103956.048,
+            "short_notional": 29722.0
+          },
+          {
+            "liq_price": 104191.776,
+            "short_notional": 47328.52
+          },
+          {
+            "liq_price": 104427.504,
+            "short_notional": 60897.03
+          },
+          {
+            "liq_price": 104663.232,
+            "short_notional": 9614.4
+          },
+          {
+            "liq_price": 104898.96,
+            "short_notional": 1770.79
+          },
+          {
+            "liq_price": 105134.688,
+            "short_notional": 5194.03
+          },
+          {
+            "liq_price": 105370.416,
+            "short_notional": 1507848.3
+          },
+          {
+            "liq_price": 105606.144,
+            "short_notional": 2783.95
+          },
+          {
+            "liq_price": 105841.872,
+            "short_notional": 81114.95
+          },
+          {
+            "liq_price": 106077.6,
+            "short_notional": 593.56
+          },
+          {
+            "liq_price": 106313.328,
+            "short_notional": 2501084.92
+          },
+          {
+            "liq_price": 106549.056,
+            "short_notional": 11768.48
+          },
+          {
+            "liq_price": 106784.784,
+            "short_notional": 352.65
+          },
+          {
+            "liq_price": 107020.512,
+            "short_notional": 11426.21
+          },
+          {
+            "liq_price": 107256.24,
+            "short_notional": 46275.29
+          },
+          {
+            "liq_price": 107491.968,
+            "short_notional": 2719195.08
+          },
+          {
+            "liq_price": 107727.696,
+            "short_notional": 33821.78
+          },
+          {
+            "liq_price": 107963.424,
+            "short_notional": 32084.47
+          },
+          {
+            "liq_price": 108199.152,
+            "short_notional": 137437.44
+          },
+          {
+            "liq_price": 108434.88,
+            "short_notional": 104363.39
+          },
+          {
+            "liq_price": 108670.608,
+            "short_notional": 1521236.23
+          },
+          {
+            "liq_price": 108906.336,
+            "short_notional": 255683.79
+          },
+          {
+            "liq_price": 109142.064,
+            "short_notional": 147134.35
+          },
+          {
+            "liq_price": 109377.792,
+            "short_notional": 752.92
+          },
+          {
+            "liq_price": 109613.52,
+            "short_notional": 39402.88
+          },
+          {
+            "liq_price": 109849.248,
+            "short_notional": 605821.9
+          },
+          {
+            "liq_price": 110084.976,
+            "short_notional": 100459.73
+          },
+          {
+            "liq_price": 110320.704,
+            "short_notional": 26196.45
+          },
+          {
+            "liq_price": 110556.432,
+            "short_notional": 2455.34
+          },
+          {
+            "liq_price": 110792.16,
+            "short_notional": 5133.21
+          },
+          {
+            "liq_price": 111027.888,
+            "short_notional": 181876.88
+          },
+          {
+            "liq_price": 111263.616,
+            "short_notional": 131302.85
+          },
+          {
+            "liq_price": 111499.344,
+            "short_notional": 229197.39
+          },
+          {
+            "liq_price": 111735.072,
+            "short_notional": 3912751.95
+          },
+          {
+            "liq_price": 111970.8,
+            "short_notional": 87265.56
+          },
+          {
+            "liq_price": 112206.528,
+            "short_notional": 1420970.74
+          },
+          {
+            "liq_price": 112442.256,
+            "short_notional": 78039.64
+          },
+          {
+            "liq_price": 112677.984,
+            "short_notional": 4698.06
+          },
+          {
+            "liq_price": 112913.712,
+            "short_notional": 94538.24
+          },
+          {
+            "liq_price": 113149.44,
+            "short_notional": 136490.76
+          },
+          {
+            "liq_price": 113385.168,
+            "short_notional": 5392.04
+          },
+          {
+            "liq_price": 113620.896,
+            "short_notional": 359.72
+          },
+          {
+            "liq_price": 113856.624,
+            "short_notional": 1064.55
+          },
+          {
+            "liq_price": 114092.352,
+            "short_notional": 29047.82
+          },
+          {
+            "liq_price": 114328.08,
+            "short_notional": 60097.44
+          },
+          {
+            "liq_price": 114563.808,
+            "short_notional": 5149919.91
+          },
+          {
+            "liq_price": 114799.536,
+            "short_notional": 183266.26
+          },
+          {
+            "liq_price": 115035.264,
+            "short_notional": 22709.56
+          },
+          {
+            "liq_price": 115270.992,
+            "short_notional": 13786.32
+          },
+          {
+            "liq_price": 115506.72,
+            "short_notional": 19481.98
+          },
+          {
+            "liq_price": 115742.448,
+            "short_notional": 7689.45
+          },
+          {
+            "liq_price": 115978.176,
+            "short_notional": 18981.29
+          },
+          {
+            "liq_price": 116213.904,
+            "short_notional": 189132.59
+          },
+          {
+            "liq_price": 116449.632,
+            "short_notional": 23569.03
+          },
+          {
+            "liq_price": 116685.36,
+            "short_notional": 3145.08
+          },
+          {
+            "liq_price": 116921.088,
+            "short_notional": 24802.83
+          },
+          {
+            "liq_price": 117156.816,
+            "short_notional": 18860552.02
+          },
+          {
+            "liq_price": 117392.544,
+            "short_notional": 6865.81
+          },
+          {
+            "liq_price": 117628.272,
+            "short_notional": 2272.42
+          },
+          {
+            "liq_price": 117864.0,
+            "short_notional": 1366.75
+          },
+          {
+            "liq_price": 118099.728,
+            "short_notional": 76005.78
+          },
+          {
+            "liq_price": 118335.456,
+            "short_notional": 340188.98
+          },
+          {
+            "liq_price": 118571.184,
+            "short_notional": 3647.18
+          },
+          {
+            "liq_price": 118806.912,
+            "short_notional": 159971.62
+          },
+          {
+            "liq_price": 119042.64,
+            "short_notional": 12640.68
+          },
+          {
+            "liq_price": 119278.368,
+            "short_notional": 4341.64
+          },
+          {
+            "liq_price": 119514.096,
+            "short_notional": 73.08
+          },
+          {
+            "liq_price": 119749.824,
+            "short_notional": 823.16
+          },
+          {
+            "liq_price": 119985.552,
+            "short_notional": 235834.55
+          },
+          {
+            "liq_price": 120221.28,
+            "short_notional": 410855.52
+          },
+          {
+            "liq_price": 120457.008,
+            "short_notional": 60144.11
+          },
+          {
+            "liq_price": 120692.736,
+            "short_notional": 97458.44
+          },
+          {
+            "liq_price": 120928.464,
+            "short_notional": 47145.6
+          },
+          {
+            "liq_price": 121164.192,
+            "short_notional": 16619.77
+          },
+          {
+            "liq_price": 121399.92,
+            "short_notional": 28758.82
+          },
+          {
+            "liq_price": 121635.648,
+            "short_notional": 10855.75
+          },
+          {
+            "liq_price": 121871.376,
+            "short_notional": 436.1
+          },
+          {
+            "liq_price": 122107.104,
+            "short_notional": 697.28
+          },
+          {
+            "liq_price": 122342.832,
+            "short_notional": 24550.6
+          },
+          {
+            "liq_price": 122578.56,
+            "short_notional": 8236.34
+          },
+          {
+            "liq_price": 122814.288,
+            "short_notional": 70580.73
+          },
+          {
+            "liq_price": 123050.016,
+            "short_notional": 11205.09
+          },
+          {
+            "liq_price": 123285.744,
+            "short_notional": 2379216.38
+          },
+          {
+            "liq_price": 123521.472,
+            "short_notional": 631311.17
+          },
+          {
+            "liq_price": 123757.2,
+            "short_notional": 198457.52
+          },
+          {
+            "liq_price": 123992.928,
+            "short_notional": 18516.91
+          },
+          {
+            "liq_price": 124228.656,
+            "short_notional": 14584.02
+          },
+          {
+            "liq_price": 124464.384,
+            "short_notional": 169236.2
+          },
+          {
+            "liq_price": 124700.112,
+            "short_notional": 273.44
+          },
+          {
+            "liq_price": 124935.84,
+            "short_notional": 32298.51
+          },
+          {
+            "liq_price": 125171.568,
+            "short_notional": 7568.28
+          },
+          {
+            "liq_price": 125407.296,
+            "short_notional": 2623.65
+          },
+          {
+            "liq_price": 125643.024,
+            "short_notional": 702.94
+          },
+          {
+            "liq_price": 125878.752,
+            "short_notional": 40704.57
+          },
+          {
+            "liq_price": 126114.48,
+            "short_notional": 90531.81
+          },
+          {
+            "liq_price": 126350.208,
+            "short_notional": 1885357.73
+          },
+          {
+            "liq_price": 126585.936,
+            "short_notional": 1868914.76
+          },
+          {
+            "liq_price": 126821.664,
+            "short_notional": 641.18
+          },
+          {
+            "liq_price": 127057.392,
+            "short_notional": 750598.5
+          },
+          {
+            "liq_price": 127293.12,
+            "short_notional": 711955.13
+          },
+          {
+            "liq_price": 127528.848,
+            "short_notional": 96591.43
+          },
+          {
+            "liq_price": 127764.576,
+            "short_notional": 235050.05
+          },
+          {
+            "liq_price": 128000.304,
+            "short_notional": 93953.64
+          },
+          {
+            "liq_price": 128236.032,
+            "short_notional": 72902.66
+          },
+          {
+            "liq_price": 128471.76,
+            "short_notional": 387.07
+          },
+          {
+            "liq_price": 128707.488,
+            "short_notional": 7531.51
+          },
+          {
+            "liq_price": 128943.216,
+            "short_notional": 866954.31
+          },
+          {
+            "liq_price": 129178.944,
+            "short_notional": 26560.89
+          },
+          {
+            "liq_price": 129414.672,
+            "short_notional": 19206389.51
+          },
+          {
+            "liq_price": 129650.4,
+            "short_notional": 3434.56
+          },
+          {
+            "liq_price": 129886.128,
+            "short_notional": 350.76
+          },
+          {
+            "liq_price": 130121.856,
+            "short_notional": 18.39
+          },
+          {
+            "liq_price": 130357.584,
+            "short_notional": 217616.07
+          },
+          {
+            "liq_price": 130593.312,
+            "short_notional": 18017.63
+          },
+          {
+            "liq_price": 130829.04,
+            "short_notional": 45742.08
+          },
+          {
+            "liq_price": 131064.768,
+            "short_notional": 4250.18
+          },
+          {
+            "liq_price": 131300.496,
+            "short_notional": 7555.55
+          },
+          {
+            "liq_price": 131536.224,
+            "short_notional": 8036.44
+          },
+          {
+            "liq_price": 131771.952,
+            "short_notional": 297964.44
+          },
+          {
+            "liq_price": 132007.68,
+            "short_notional": 437.51
+          },
+          {
+            "liq_price": 132243.408,
+            "short_notional": 112913.71
+          },
+          {
+            "liq_price": 132479.136,
+            "short_notional": 43668.61
+          },
+          {
+            "liq_price": 132714.864,
+            "short_notional": 90.05
+          },
+          {
+            "liq_price": 132950.592,
+            "short_notional": 472834.54
+          },
+          {
+            "liq_price": 133186.32,
+            "short_notional": 108574.43
+          },
+          {
+            "liq_price": 133422.048,
+            "short_notional": 252050.28
+          },
+          {
+            "liq_price": 133657.776,
+            "short_notional": 2040.46
+          },
+          {
+            "liq_price": 133893.504,
+            "short_notional": 1482854.06
+          },
+          {
+            "liq_price": 134129.232,
+            "short_notional": 281.46
+          },
+          {
+            "liq_price": 134364.96,
+            "short_notional": 108953.95
+          },
+          {
+            "liq_price": 134600.688,
+            "short_notional": 8590.87
+          },
+          {
+            "liq_price": 134836.416,
+            "short_notional": 70983.36
+          },
+          {
+            "liq_price": 135072.144,
+            "short_notional": 2021101.23
+          },
+          {
+            "liq_price": 135307.872,
+            "short_notional": 826501.97
+          },
+          {
+            "liq_price": 135543.6,
+            "short_notional": 166.9
+          },
+          {
+            "liq_price": 135779.328,
+            "short_notional": 422.42
+          },
+          {
+            "liq_price": 136015.056,
+            "short_notional": 1678.85
+          },
+          {
+            "liq_price": 136250.784,
+            "short_notional": 2416097.91
+          },
+          {
+            "liq_price": 136486.512,
+            "short_notional": 2278.55
+          },
+          {
+            "liq_price": 136722.24,
+            "short_notional": 11706.25
+          },
+          {
+            "liq_price": 136957.968,
+            "short_notional": 16395.83
+          },
+          {
+            "liq_price": 137193.696,
+            "short_notional": 10056.16
+          },
+          {
+            "liq_price": 137429.424,
+            "short_notional": 684.55
+          },
+          {
+            "liq_price": 137665.152,
+            "short_notional": 47.15
+          },
+          {
+            "liq_price": 137900.88,
+            "short_notional": 5081.35
+          },
+          {
+            "liq_price": 138608.064,
+            "short_notional": 6891.27
+          },
+          {
+            "liq_price": 138843.792,
+            "short_notional": 10069.83
+          },
+          {
+            "liq_price": 139079.52,
+            "short_notional": 49113.93
+          },
+          {
+            "liq_price": 139315.248,
+            "short_notional": 493.61
+          },
+          {
+            "liq_price": 139550.976,
+            "short_notional": 11061.3
+          },
+          {
+            "liq_price": 139786.704,
+            "short_notional": 443997.93
+          },
+          {
+            "liq_price": 140022.432,
+            "short_notional": 4501.93
+          },
+          {
+            "liq_price": 140258.16,
+            "short_notional": 182813.66
+          },
+          {
+            "liq_price": 140493.888,
+            "short_notional": 2773.1
+          },
+          {
+            "liq_price": 140729.616,
+            "short_notional": 885.87
+          },
+          {
+            "liq_price": 140965.344,
+            "short_notional": 2133.34
+          },
+          {
+            "liq_price": 141201.072,
+            "short_notional": 300600.82
+          },
+          {
+            "liq_price": 141436.8,
+            "short_notional": 19898.74
+          },
+          {
+            "liq_price": 141672.528,
+            "short_notional": 3726.39
+          },
+          {
+            "liq_price": 141908.256,
+            "short_notional": 8800.2
+          },
+          {
+            "liq_price": 142143.984,
+            "short_notional": 839270.41
+          },
+          {
+            "liq_price": 142379.712,
+            "short_notional": 330840.0
+          },
+          {
+            "liq_price": 142615.44,
+            "short_notional": 169.25
+          },
+          {
+            "liq_price": 142851.168,
+            "short_notional": 37624.07
+          },
+          {
+            "liq_price": 143086.896,
+            "short_notional": 5274.65
+          },
+          {
+            "liq_price": 143322.624,
+            "short_notional": 1205.04
+          },
+          {
+            "liq_price": 143558.352,
+            "short_notional": 135.31
+          },
+          {
+            "liq_price": 143794.08,
+            "short_notional": 9670.98
+          },
+          {
+            "liq_price": 144029.808,
+            "short_notional": 909.91
+          },
+          {
+            "liq_price": 144265.536,
+            "short_notional": 425.72
+          },
+          {
+            "liq_price": 144501.264,
+            "short_notional": 112456.87
+          },
+          {
+            "liq_price": 144736.992,
+            "short_notional": 1757002.42
+          },
+          {
+            "liq_price": 144972.72,
+            "short_notional": 3914.03
+          },
+          {
+            "liq_price": 145208.448,
+            "short_notional": 18898.79
+          },
+          {
+            "liq_price": 145444.176,
+            "short_notional": 1244519.38
+          },
+          {
+            "liq_price": 145679.904,
+            "short_notional": 2368.12
+          },
+          {
+            "liq_price": 145915.632,
+            "short_notional": 3038.06
+          },
+          {
+            "liq_price": 146151.36,
+            "short_notional": 48120.1
+          },
+          {
+            "liq_price": 146387.088,
+            "short_notional": 12941.0
+          },
+          {
+            "liq_price": 146622.816,
+            "short_notional": 40262.81
+          },
+          {
+            "liq_price": 146858.544,
+            "short_notional": 81.09
+          },
+          {
+            "liq_price": 147094.272,
+            "short_notional": 5690.95
+          },
+          {
+            "liq_price": 147330.0,
+            "short_notional": 38.66
+          },
+          {
+            "liq_price": 147565.728,
+            "short_notional": 665.7
+          },
+          {
+            "liq_price": 147801.456,
+            "short_notional": 506.34
+          },
+          {
+            "liq_price": 148037.184,
+            "short_notional": 16177.07
+          },
+          {
+            "liq_price": 148272.912,
+            "short_notional": 11799257.08
+          },
+          {
+            "liq_price": 148508.64,
+            "short_notional": 16.5
+          },
+          {
+            "liq_price": 148744.368,
+            "short_notional": 1699516.38
+          },
+          {
+            "liq_price": 148980.096,
+            "short_notional": 2940.94
+          },
+          {
+            "liq_price": 149215.824,
+            "short_notional": 86015.26
+          },
+          {
+            "liq_price": 149451.552,
+            "short_notional": 1442954.73
+          },
+          {
+            "liq_price": 149687.28,
+            "short_notional": 12009.87
+          },
+          {
+            "liq_price": 149923.008,
+            "short_notional": 404381.01
+          },
+          {
+            "liq_price": 150158.736,
+            "short_notional": 21388.07
+          },
+          {
+            "liq_price": 150394.464,
+            "short_notional": 1679263.1
+          },
+          {
+            "liq_price": 150630.192,
+            "short_notional": 1687.81
+          },
+          {
+            "liq_price": 150865.92,
+            "short_notional": 3844.72
+          },
+          {
+            "liq_price": 151101.648,
+            "short_notional": 1122.07
+          },
+          {
+            "liq_price": 151337.376,
+            "short_notional": 3612.77
+          },
+          {
+            "liq_price": 151573.104,
+            "short_notional": 20050.08
+          },
+          {
+            "liq_price": 151808.832,
+            "short_notional": 51.39
+          },
+          {
+            "liq_price": 152044.56,
+            "short_notional": 119.28
+          },
+          {
+            "liq_price": 152280.288,
+            "short_notional": 1884426.13
+          },
+          {
+            "liq_price": 152516.016,
+            "short_notional": 45176.8
+          },
+          {
+            "liq_price": 152751.744,
+            "short_notional": 209.33
+          },
+          {
+            "liq_price": 152987.472,
+            "short_notional": 30211.84
+          },
+          {
+            "liq_price": 153223.2,
+            "short_notional": 1370.99
+          },
+          {
+            "liq_price": 153458.928,
+            "short_notional": 130945.96
+          },
+          {
+            "liq_price": 153694.656,
+            "short_notional": 479.47
+          },
+          {
+            "liq_price": 153930.384,
+            "short_notional": 17.44
+          },
+          {
+            "liq_price": 154401.84,
+            "short_notional": 2037.16
+          },
+          {
+            "liq_price": 154637.568,
+            "short_notional": 330.49
+          },
+          {
+            "liq_price": 154873.296,
+            "short_notional": 949038.57
+          },
+          {
+            "liq_price": 155109.024,
+            "short_notional": 4186.06
+          },
+          {
+            "liq_price": 155344.752,
+            "short_notional": 1244.17
+          },
+          {
+            "liq_price": 155580.48,
+            "short_notional": 6744.65
+          },
+          {
+            "liq_price": 155816.208,
+            "short_notional": 404.51
+          },
+          {
+            "liq_price": 156051.936,
+            "short_notional": 43898.68
+          },
+          {
+            "liq_price": 156287.664,
+            "short_notional": 234851.09
+          },
+          {
+            "liq_price": 156523.392,
+            "short_notional": 54.22
+          },
+          {
+            "liq_price": 156759.12,
+            "short_notional": 47912.19
+          },
+          {
+            "liq_price": 156994.848,
+            "short_notional": 267597.01
+          },
+          {
+            "liq_price": 157230.576,
+            "short_notional": 5830.5
+          },
+          {
+            "liq_price": 157466.304,
+            "short_notional": 96.65
+          },
+          {
+            "liq_price": 157702.032,
+            "short_notional": 63.65
+          },
+          {
+            "liq_price": 157937.76,
+            "short_notional": 135.78
+          },
+          {
+            "liq_price": 158173.488,
+            "short_notional": 241558.97
+          },
+          {
+            "liq_price": 158409.216,
+            "short_notional": 1160.72
+          },
+          {
+            "liq_price": 158644.944,
+            "short_notional": 10315.93
+          },
+          {
+            "liq_price": 158880.672,
+            "short_notional": 18386.78
+          },
+          {
+            "liq_price": 159116.4,
+            "short_notional": 13543.99
+          },
+          {
+            "liq_price": 159352.128,
+            "short_notional": 152848.86
+          },
+          {
+            "liq_price": 159587.856,
+            "short_notional": 63503.24
+          },
+          {
+            "liq_price": 159823.584,
+            "short_notional": 193669.88
+          },
+          {
+            "liq_price": 160059.312,
+            "short_notional": 3675.0
+          },
+          {
+            "liq_price": 160295.04,
+            "short_notional": 8014.75
+          },
+          {
+            "liq_price": 160530.768,
+            "short_notional": 19877.53
+          },
+          {
+            "liq_price": 160766.496,
+            "short_notional": 7.07
+          },
+          {
+            "liq_price": 161002.224,
+            "short_notional": 54.69
+          },
+          {
+            "liq_price": 161237.952,
+            "short_notional": 1431.34
+          },
+          {
+            "liq_price": 161473.68,
+            "short_notional": 891007.99
+          },
+          {
+            "liq_price": 161709.408,
+            "short_notional": 1668.48
+          },
+          {
+            "liq_price": 161945.136,
+            "short_notional": 62763.99
+          },
+          {
+            "liq_price": 162180.864,
+            "short_notional": 14696.23
+          },
+          {
+            "liq_price": 162416.592,
+            "short_notional": 1171515.83
+          },
+          {
+            "liq_price": 162652.32,
+            "short_notional": 93.82
+          },
+          {
+            "liq_price": 162888.048,
+            "short_notional": 409.22
+          },
+          {
+            "liq_price": 163123.776,
+            "short_notional": 76484.78
+          },
+          {
+            "liq_price": 163359.504,
+            "short_notional": 1550277.45
+          },
+          {
+            "liq_price": 163595.232,
+            "short_notional": 1066.43
+          },
+          {
+            "liq_price": 163830.96,
+            "short_notional": 3892.81
+          },
+          {
+            "liq_price": 164066.688,
+            "short_notional": 22133.92
+          },
+          {
+            "liq_price": 164302.416,
+            "short_notional": 11408.76
+          },
+          {
+            "liq_price": 164538.144,
+            "short_notional": 23189.98
+          },
+          {
+            "liq_price": 164773.872,
+            "short_notional": 1391501.91
+          },
+          {
+            "liq_price": 165009.6,
+            "short_notional": 9.43
+          },
+          {
+            "liq_price": 165245.328,
+            "short_notional": 905838.11
+          },
+          {
+            "liq_price": 165481.056,
+            "short_notional": 200334.38
+          },
+          {
+            "liq_price": 165716.784,
+            "short_notional": 9099.1
+          },
+          {
+            "liq_price": 165952.512,
+            "short_notional": 145.21
+          },
+          {
+            "liq_price": 166188.24,
+            "short_notional": 609.59
+          },
+          {
+            "liq_price": 166423.968,
+            "short_notional": 10935.42
+          },
+          {
+            "liq_price": 166659.696,
+            "short_notional": 27161.99
+          },
+          {
+            "liq_price": 167131.152,
+            "short_notional": 101869.38
+          },
+          {
+            "liq_price": 167366.88,
+            "short_notional": 21381.0
+          },
+          {
+            "liq_price": 167838.336,
+            "short_notional": 739.24
+          },
+          {
+            "liq_price": 168074.064,
+            "short_notional": 260848.12
+          },
+          {
+            "liq_price": 168309.792,
+            "short_notional": 574.7
+          },
+          {
+            "liq_price": 168545.52,
+            "short_notional": 1209.28
+          },
+          {
+            "liq_price": 169016.976,
+            "short_notional": 50037.51
+          },
+          {
+            "liq_price": 169252.704,
+            "short_notional": 66331.03
+          },
+          {
+            "liq_price": 169488.432,
+            "short_notional": 420.07
+          },
+          {
+            "liq_price": 169724.16,
+            "short_notional": 91.46
+          },
+          {
+            "liq_price": 169959.888,
+            "short_notional": 6.13
+          },
+          {
+            "liq_price": 170195.616,
+            "short_notional": 245.63
+          },
+          {
+            "liq_price": 170431.344,
+            "short_notional": 47663.73
+          },
+          {
+            "liq_price": 170667.072,
+            "short_notional": 13387.46
+          },
+          {
+            "liq_price": 170902.8,
+            "short_notional": 440627.96
+          },
+          {
+            "liq_price": 171138.528,
+            "short_notional": 30181.2
+          },
+          {
+            "liq_price": 171374.256,
+            "short_notional": 126183.31
+          },
+          {
+            "liq_price": 171845.712,
+            "short_notional": 27000.76
+          },
+          {
+            "liq_price": 172081.44,
+            "short_notional": 96842.25
+          },
+          {
+            "liq_price": 172317.168,
+            "short_notional": 1121625.88
+          },
+          {
+            "liq_price": 172552.896,
+            "short_notional": 202.73
+          },
+          {
+            "liq_price": 172788.624,
+            "short_notional": 363.02
+          },
+          {
+            "liq_price": 173024.352,
+            "short_notional": 7636.64
+          },
+          {
+            "liq_price": 173260.08,
+            "short_notional": 22.16
+          },
+          {
+            "liq_price": 173495.808,
+            "short_notional": 179.62
+          },
+          {
+            "liq_price": 173731.536,
+            "short_notional": 2527.48
+          },
+          {
+            "liq_price": 173967.264,
+            "short_notional": 4477.42
+          },
+          {
+            "liq_price": 174202.992,
+            "short_notional": 82.03
+          },
+          {
+            "liq_price": 174438.72,
+            "short_notional": 32532.35
+          },
+          {
+            "liq_price": 174674.448,
+            "short_notional": 235716.21
+          },
+          {
+            "liq_price": 174910.176,
+            "short_notional": 15179.47
+          },
+          {
+            "liq_price": 175145.904,
+            "short_notional": 446.94
+          },
+          {
+            "liq_price": 175381.632,
+            "short_notional": 2582.64
+          },
+          {
+            "liq_price": 175617.36,
+            "short_notional": 78.73
+          },
+          {
+            "liq_price": 175853.088,
+            "short_notional": 3134.24
+          },
+          {
+            "liq_price": 176088.816,
+            "short_notional": 31988.76
+          },
+          {
+            "liq_price": 176324.544,
+            "short_notional": 72.13
+          },
+          {
+            "liq_price": 176560.272,
+            "short_notional": 251.29
+          },
+          {
+            "liq_price": 176796.0,
+            "short_notional": 559.15
+          },
+          {
+            "liq_price": 177031.728,
+            "short_notional": 8127.43
+          },
+          {
+            "liq_price": 177267.456,
+            "short_notional": 49.03
+          },
+          {
+            "liq_price": 177503.184,
+            "short_notional": 10893.93
+          },
+          {
+            "liq_price": 177738.912,
+            "short_notional": 4416.13
+          },
+          {
+            "liq_price": 177974.64,
+            "short_notional": 93.82
+          },
+          {
+            "liq_price": 178210.368,
+            "short_notional": 33458.76
+          },
+          {
+            "liq_price": 178446.096,
+            "short_notional": 2520.88
+          },
+          {
+            "liq_price": 178681.824,
+            "short_notional": 10034.47
+          },
+          {
+            "liq_price": 178917.552,
+            "short_notional": 244375.92
+          },
+          {
+            "liq_price": 179153.28,
+            "short_notional": 119357.1
+          },
+          {
+            "liq_price": 179389.008,
+            "short_notional": 10742.6
+          },
+          {
+            "liq_price": 179624.736,
+            "short_notional": 1144.22
+          },
+          {
+            "liq_price": 179860.464,
+            "short_notional": 638548.49
+          },
+          {
+            "liq_price": 180096.192,
+            "short_notional": 3988.99
+          },
+          {
+            "liq_price": 180331.92,
+            "short_notional": 429.97
+          },
+          {
+            "liq_price": 180567.648,
+            "short_notional": 27.34
+          },
+          {
+            "liq_price": 180803.376,
+            "short_notional": 1511.49
+          },
+          {
+            "liq_price": 181039.104,
+            "short_notional": 21810.5
+          },
+          {
+            "liq_price": 181274.832,
+            "short_notional": 10530.44
+          },
+          {
+            "liq_price": 181510.56,
+            "short_notional": 77277.77
+          },
+          {
+            "liq_price": 181746.288,
+            "short_notional": 128722.1
+          },
+          {
+            "liq_price": 182217.744,
+            "short_notional": 20.74
+          },
+          {
+            "liq_price": 182453.472,
+            "short_notional": 4756.52
+          },
+          {
+            "liq_price": 182689.2,
+            "short_notional": 1501.59
+          },
+          {
+            "liq_price": 182924.928,
+            "short_notional": 2244.6
+          },
+          {
+            "liq_price": 183160.656,
+            "short_notional": 16721.6
+          },
+          {
+            "liq_price": 183396.384,
+            "short_notional": 991.94
+          },
+          {
+            "liq_price": 183632.112,
+            "short_notional": 85.8
+          },
+          {
+            "liq_price": 183867.84,
+            "short_notional": 426.2
+          },
+          {
+            "liq_price": 184103.568,
+            "short_notional": 43029.32
+          },
+          {
+            "liq_price": 184339.296,
+            "short_notional": 77.79
+          },
+          {
+            "liq_price": 184575.024,
+            "short_notional": 8459.81
+          },
+          {
+            "liq_price": 184810.752,
+            "short_notional": 7710.19
+          },
+          {
+            "liq_price": 185046.48,
+            "short_notional": 1810.86
+          },
+          {
+            "liq_price": 185282.208,
+            "short_notional": 1323.85
+          },
+          {
+            "liq_price": 185517.936,
+            "short_notional": 6.13
+          },
+          {
+            "liq_price": 185753.664,
+            "short_notional": 59141.33
+          },
+          {
+            "liq_price": 185989.392,
+            "short_notional": 30.64
+          },
+          {
+            "liq_price": 186225.12,
+            "short_notional": 929.71
+          },
+          {
+            "liq_price": 186460.848,
+            "short_notional": 8059.07
+          },
+          {
+            "liq_price": 186932.304,
+            "short_notional": 9819.01
+          },
+          {
+            "liq_price": 187168.032,
+            "short_notional": 36893.79
+          },
+          {
+            "liq_price": 187403.76,
+            "short_notional": 4724.46
+          },
+          {
+            "liq_price": 187639.488,
+            "short_notional": 112.68
+          },
+          {
+            "liq_price": 188110.944,
+            "short_notional": 15.09
+          },
+          {
+            "liq_price": 188346.672,
+            "short_notional": 48.56
+          },
+          {
+            "liq_price": 188582.4,
+            "short_notional": 47526.54
+          },
+          {
+            "liq_price": 188818.128,
+            "short_notional": 14538.76
+          },
+          {
+            "liq_price": 189289.584,
+            "short_notional": 15.56
+          },
+          {
+            "liq_price": 189525.312,
+            "short_notional": 1288.96
+          },
+          {
+            "liq_price": 189761.04,
+            "short_notional": 263.54
+          },
+          {
+            "liq_price": 189996.768,
+            "short_notional": 2837.22
+          },
+          {
+            "liq_price": 190232.496,
+            "short_notional": 141436.8
+          },
+          {
+            "liq_price": 190468.224,
+            "short_notional": 1626.99
+          },
+          {
+            "liq_price": 190703.952,
+            "short_notional": 3111.61
+          },
+          {
+            "liq_price": 191175.408,
+            "short_notional": 21.22
+          },
+          {
+            "liq_price": 191646.864,
+            "short_notional": 300891.71
+          },
+          {
+            "liq_price": 191882.592,
+            "short_notional": 209.8
+          },
+          {
+            "liq_price": 192354.048,
+            "short_notional": 48.56
+          },
+          {
+            "liq_price": 192589.776,
+            "short_notional": 84863.97
+          },
+          {
+            "liq_price": 192825.504,
+            "short_notional": 3188.93
+          },
+          {
+            "liq_price": 193061.232,
+            "short_notional": 41695.1
+          },
+          {
+            "liq_price": 193296.96,
+            "short_notional": 3967.77
+          },
+          {
+            "liq_price": 193532.688,
+            "short_notional": 7036.48
+          },
+          {
+            "liq_price": 193768.416,
+            "short_notional": 1590.69
+          },
+          {
+            "liq_price": 194004.144,
+            "short_notional": 3817.38
+          },
+          {
+            "liq_price": 194239.872,
+            "short_notional": 338.51
+          },
+          {
+            "liq_price": 194475.6,
+            "short_notional": 222.06
+          },
+          {
+            "liq_price": 194711.328,
+            "short_notional": 172.08
+          },
+          {
+            "liq_price": 194947.056,
+            "short_notional": 246493.7
+          },
+          {
+            "liq_price": 195182.784,
+            "short_notional": 1609.08
+          },
+          {
+            "liq_price": 195418.512,
+            "short_notional": 2432.24
+          },
+          {
+            "liq_price": 195889.968,
+            "short_notional": 34157.46
+          },
+          {
+            "liq_price": 196125.696,
+            "short_notional": 172294.54
+          },
+          {
+            "liq_price": 196361.424,
+            "short_notional": 56.1
+          },
+          {
+            "liq_price": 196597.152,
+            "short_notional": 37.72
+          },
+          {
+            "liq_price": 196832.88,
+            "short_notional": 1604.36
+          },
+          {
+            "liq_price": 197068.608,
+            "short_notional": 254.11
+          },
+          {
+            "liq_price": 197304.336,
+            "short_notional": 75210.9
+          },
+          {
+            "liq_price": 197540.064,
+            "short_notional": 9900.58
+          },
+          {
+            "liq_price": 197775.792,
+            "short_notional": 8393.33
+          },
+          {
+            "liq_price": 198482.976,
+            "short_notional": 4059.24
+          },
+          {
+            "liq_price": 198718.704,
+            "short_notional": 3275.68
+          },
+          {
+            "liq_price": 198954.432,
+            "short_notional": 8101.5
+          },
+          {
+            "liq_price": 199190.16,
+            "short_notional": 107631.05
+          },
+          {
+            "liq_price": 199661.616,
+            "short_notional": 18534.35
+          },
+          {
+            "liq_price": 200133.072,
+            "short_notional": 35.36
+          },
+          {
+            "liq_price": 200368.8,
+            "short_notional": 686.91
+          },
+          {
+            "liq_price": 200604.528,
+            "short_notional": 77315.96
+          },
+          {
+            "liq_price": 200840.256,
+            "short_notional": 478.53
+          },
+          {
+            "liq_price": 201075.984,
+            "short_notional": 7.07
+          },
+          {
+            "liq_price": 201311.712,
+            "short_notional": 14036.19
+          },
+          {
+            "liq_price": 201547.44,
+            "short_notional": 118392.03
+          },
+          {
+            "liq_price": 201783.168,
+            "short_notional": 1143.75
+          },
+          {
+            "liq_price": 202018.896,
+            "short_notional": 489.84
+          },
+          {
+            "liq_price": 202254.624,
+            "short_notional": 36.77
+          },
+          {
+            "liq_price": 202490.352,
+            "short_notional": 2485.52
+          },
+          {
+            "liq_price": 202726.08,
+            "short_notional": 2989.03
+          },
+          {
+            "liq_price": 203197.536,
+            "short_notional": 1337.05
+          },
+          {
+            "liq_price": 203433.264,
+            "short_notional": 72.6
+          },
+          {
+            "liq_price": 203904.72,
+            "short_notional": 11314.94
+          },
+          {
+            "liq_price": 204140.448,
+            "short_notional": 28.76
+          },
+          {
+            "liq_price": 204376.176,
+            "short_notional": 416389.94
+          },
+          {
+            "liq_price": 204611.904,
+            "short_notional": 237.61
+          },
+          {
+            "liq_price": 204847.632,
+            "short_notional": 1234.27
+          },
+          {
+            "liq_price": 205319.088,
+            "short_notional": 10375.8
+          },
+          {
+            "liq_price": 205554.816,
+            "short_notional": 150.39
+          },
+          {
+            "liq_price": 205790.544,
+            "short_notional": 9.9
+          },
+          {
+            "liq_price": 206026.272,
+            "short_notional": 70781.1
+          },
+          {
+            "liq_price": 206262.0,
+            "short_notional": 5963.45
+          },
+          {
+            "liq_price": 206733.456,
+            "short_notional": 19094.91
+          },
+          {
+            "liq_price": 206969.184,
+            "short_notional": 9950.55
+          },
+          {
+            "liq_price": 207440.64,
+            "short_notional": 507.29
+          },
+          {
+            "liq_price": 207676.368,
+            "short_notional": 38.19
+          },
+          {
+            "liq_price": 207912.096,
+            "short_notional": 103.25
+          },
+          {
+            "liq_price": 208383.552,
+            "short_notional": 40.07
+          },
+          {
+            "liq_price": 208619.28,
+            "short_notional": 283.82
+          },
+          {
+            "liq_price": 209562.192,
+            "short_notional": 43095.32
+          },
+          {
+            "liq_price": 209797.92,
+            "short_notional": 39.6
+          },
+          {
+            "liq_price": 210033.648,
+            "short_notional": 1065.49
+          },
+          {
+            "liq_price": 210269.376,
+            "short_notional": 1078.69
+          },
+          {
+            "liq_price": 210505.104,
+            "short_notional": 1051.82
+          },
+          {
+            "liq_price": 210740.832,
+            "short_notional": 14.14
+          },
+          {
+            "liq_price": 210976.56,
+            "short_notional": 33.94
+          },
+          {
+            "liq_price": 211212.288,
+            "short_notional": 743.01
+          },
+          {
+            "liq_price": 211683.744,
+            "short_notional": 697.75
+          },
+          {
+            "liq_price": 211919.472,
+            "short_notional": 9.43
+          },
+          {
+            "liq_price": 212155.2,
+            "short_notional": 27.34
+          },
+          {
+            "liq_price": 212390.928,
+            "short_notional": 109090.2
+          },
+          {
+            "liq_price": 212626.656,
+            "short_notional": 1854.71
+          },
+          {
+            "liq_price": 212862.384,
+            "short_notional": 2345.49
+          },
+          {
+            "liq_price": 213098.112,
+            "short_notional": 111.26
+          },
+          {
+            "liq_price": 213333.84,
+            "short_notional": 3395.9
+          },
+          {
+            "liq_price": 213569.568,
+            "short_notional": 7655.03
+          },
+          {
+            "liq_price": 214041.024,
+            "short_notional": 31171.26
+          },
+          {
+            "liq_price": 214512.48,
+            "short_notional": 32545.08
+          },
+          {
+            "liq_price": 214748.208,
+            "short_notional": 31243.39
+          },
+          {
+            "liq_price": 215219.664,
+            "short_notional": 1885.82
+          },
+          {
+            "liq_price": 215455.392,
+            "short_notional": 2676.93
+          },
+          {
+            "liq_price": 215926.848,
+            "short_notional": 490.31
+          },
+          {
+            "liq_price": 216398.304,
+            "short_notional": 348.41
+          },
+          {
+            "liq_price": 216634.032,
+            "short_notional": 254.11
+          },
+          {
+            "liq_price": 217105.488,
+            "short_notional": 536.52
+          },
+          {
+            "liq_price": 217341.216,
+            "short_notional": 359.25
+          },
+          {
+            "liq_price": 217576.944,
+            "short_notional": 192.35
+          },
+          {
+            "liq_price": 217812.672,
+            "short_notional": 4970.56
+          },
+          {
+            "liq_price": 218048.4,
+            "short_notional": 373.39
+          },
+          {
+            "liq_price": 218755.584,
+            "short_notional": 137.67
+          },
+          {
+            "liq_price": 218991.312,
+            "short_notional": 10.84
+          },
+          {
+            "liq_price": 219227.04,
+            "short_notional": 5246.83
+          },
+          {
+            "liq_price": 219462.768,
+            "short_notional": 9060552.2
+          },
+          {
+            "liq_price": 219698.496,
+            "short_notional": 394.14
+          },
+          {
+            "liq_price": 219934.224,
+            "short_notional": 2372.37
+          },
+          {
+            "liq_price": 220169.952,
+            "short_notional": 2945.66
+          },
+          {
+            "liq_price": 220405.68,
+            "short_notional": 5335.94
+          },
+          {
+            "liq_price": 220641.408,
+            "short_notional": 44.79
+          },
+          {
+            "liq_price": 221112.864,
+            "short_notional": 669.47
+          },
+          {
+            "liq_price": 221348.592,
+            "short_notional": 1343.65
+          },
+          {
+            "liq_price": 221584.32,
+            "short_notional": 3553.36
+          },
+          {
+            "liq_price": 221820.048,
+            "short_notional": 64.59
+          },
+          {
+            "liq_price": 222055.776,
+            "short_notional": 4.71
+          },
+          {
+            "liq_price": 222291.504,
+            "short_notional": 50.45
+          },
+          {
+            "liq_price": 222527.232,
+            "short_notional": 8957.66
+          },
+          {
+            "liq_price": 222762.96,
+            "short_notional": 21.22
+          },
+          {
+            "liq_price": 222998.688,
+            "short_notional": 50641.45
+          },
+          {
+            "liq_price": 223234.416,
+            "short_notional": 90.52
+          },
+          {
+            "liq_price": 223470.144,
+            "short_notional": 450.71
+          },
+          {
+            "liq_price": 223705.872,
+            "short_notional": 23.57
+          },
+          {
+            "liq_price": 223941.6,
+            "short_notional": 125.88
+          },
+          {
+            "liq_price": 224177.328,
+            "short_notional": 214838.73
+          },
+          {
+            "liq_price": 224648.784,
+            "short_notional": 22382.37
+          },
+          {
+            "liq_price": 224884.512,
+            "short_notional": 279.57
+          },
+          {
+            "liq_price": 225120.24,
+            "short_notional": 462.97
+          },
+          {
+            "liq_price": 225355.968,
+            "short_notional": 543.59
+          },
+          {
+            "liq_price": 225591.696,
+            "short_notional": 2279.02
+          },
+          {
+            "liq_price": 225827.424,
+            "short_notional": 539.35
+          },
+          {
+            "liq_price": 226063.152,
+            "short_notional": 4797.54
+          },
+          {
+            "liq_price": 226298.88,
+            "short_notional": 6385.87
+          },
+          {
+            "liq_price": 226534.608,
+            "short_notional": 233.37
+          },
+          {
+            "liq_price": 226770.336,
+            "short_notional": 142.38
+          },
+          {
+            "liq_price": 227006.064,
+            "short_notional": 183.4
+          },
+          {
+            "liq_price": 227241.792,
+            "short_notional": 1081.99
+          },
+          {
+            "liq_price": 227477.52,
+            "short_notional": 10769.94
+          },
+          {
+            "liq_price": 227713.248,
+            "short_notional": 5.66
+          },
+          {
+            "liq_price": 227948.976,
+            "short_notional": 15555.22
+          },
+          {
+            "liq_price": 228184.704,
+            "short_notional": 5960.15
+          },
+          {
+            "liq_price": 228420.432,
+            "short_notional": 430.91
+          },
+          {
+            "liq_price": 228656.16,
+            "short_notional": 714027.66
+          },
+          {
+            "liq_price": 229127.616,
+            "short_notional": 7560.74
+          },
+          {
+            "liq_price": 229363.344,
+            "short_notional": 20018.96
+          },
+          {
+            "liq_price": 229599.072,
+            "short_notional": 473.34
+          },
+          {
+            "liq_price": 229834.8,
+            "short_notional": 70.72
+          },
+          {
+            "liq_price": 230070.528,
+            "short_notional": 23.1
+          },
+          {
+            "liq_price": 230306.256,
+            "short_notional": 49609.9
+          },
+          {
+            "liq_price": 230541.984,
+            "short_notional": 108.43
+          },
+          {
+            "liq_price": 230777.712,
+            "short_notional": 28231.73
+          },
+          {
+            "liq_price": 231013.44,
+            "short_notional": 10197.12
+          },
+          {
+            "liq_price": 231249.168,
+            "short_notional": 1646.32
+          },
+          {
+            "liq_price": 231484.896,
+            "short_notional": 9805.81
+          },
+          {
+            "liq_price": 231720.624,
+            "short_notional": 95619.29
+          },
+          {
+            "liq_price": 231956.352,
+            "short_notional": 9739.34
+          },
+          {
+            "liq_price": 232192.08,
+            "short_notional": 2112.12
+          },
+          {
+            "liq_price": 232427.808,
+            "short_notional": 813.26
+          },
+          {
+            "liq_price": 232663.536,
+            "short_notional": 488.9
+          },
+          {
+            "liq_price": 232899.264,
+            "short_notional": 787.33
+          },
+          {
+            "liq_price": 233370.72,
+            "short_notional": 556.32
+          },
+          {
+            "liq_price": 233842.176,
+            "short_notional": 272.97
+          },
+          {
+            "liq_price": 234077.904,
+            "short_notional": 24.04
+          },
+          {
+            "liq_price": 234313.632,
+            "short_notional": 17082.74
+          },
+          {
+            "liq_price": 234549.36,
+            "short_notional": 125.41
+          },
+          {
+            "liq_price": 234785.088,
+            "short_notional": 381.88
+          },
+          {
+            "liq_price": 235020.816,
+            "short_notional": 524.73
+          },
+          {
+            "liq_price": 235256.544,
+            "short_notional": 280.52
+          },
+          {
+            "liq_price": 235492.272,
+            "short_notional": 336.62
+          },
+          {
+            "liq_price": 235728.0,
+            "short_notional": 65.06
+          }
+        ],
+        "snapshot_time": "2026-12-24T00:27:33.960338Z"
+      }
+    },
+    "taker_flow": {
+      "buy": 15919222.0,
+      "imbalance": 0.03342789790557682,
+      "sell": 14889356.0,
+      "t": 1798070400000
+    }
   }
 ]
